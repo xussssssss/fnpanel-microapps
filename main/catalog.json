@@ -2,7 +2,7 @@
   "schema": "fnpanel-store-catalog/v1",
   "name": "fnPanel 微应用目录",
   "updated_at": "2026-12-08T00:00:00Z",
-  "base_url": "https://raw.githubusercontent.com/fnpanel-microapps/main/bundles/",
+  "base_url": "https://raw.githubusercontent.com/xussssssss/fnpanel-microapps/refs/heads/main/main/main/bundles/",
   "apps": [
     {
       "id": "console",
