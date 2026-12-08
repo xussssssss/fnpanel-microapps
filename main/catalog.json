@@ -1,0 +1,44 @@
+{
+  "schema": "fnpanel-store-catalog/v1",
+  "name": "fnPanel 微应用目录",
+  "updated_at": "2026-12-08T00:00:00Z",
+  "base_url": "https://raw.githubusercontent.com/fnpanel-microapps/main/bundles/",
+  "apps": [
+    {
+      "id": "console",
+      "name": "fnPanel 主控台",
+      "version": "2.0.0",
+      "desc": "面板入口与动态侧栏，加载各微应用页面，按 manifest.nav 自动生成导航。",
+      "icon": "plug",
+      "source": "official",
+      "role": "shell",
+      "capabilities": ["metrics.read"],
+      "risk": "low",
+      "bundle": "console.bundle.zip"
+    },
+    {
+      "id": "store",
+      "name": "fnPanel 微应用商店",
+      "version": "1.1.0",
+      "desc": "浏览在线目录、确认能力后安装或更新微应用，与 CLI 共用生命周期内核。",
+      "icon": "store",
+      "source": "official",
+      "role": "store",
+      "capabilities": ["plugin.install"],
+      "risk": "mid",
+      "bundle": "store.bundle.zip"
+    },
+    {
+      "id": "hello",
+      "name": "Hello 示例",
+      "version": "1.0.0",
+      "desc": "最小微应用示例，演示标准库 entry 与 Unix socket 代理闭环。",
+      "icon": "plug",
+      "source": "official",
+      "role": "feature",
+      "capabilities": ["metrics.read"],
+      "risk": "low",
+      "bundle": "hello.bundle.zip"
+    }
+  ]
+}
